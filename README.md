@@ -290,7 +290,7 @@ without reconstructing or modifying the underlying trees.
 
 Figure:
 
-![Antibody lineage trees](figures/lineage_trees/S2_lineage_trees_corrected.pdf)
+[Antibody lineage trees](figures/lineage_trees/S2_lineage_trees_corrected.pdf)
 
 ## 12. Somatic hypermutation
 
@@ -396,10 +396,26 @@ distributed with this repository.
 
 ## 17. Repository scope
 
-Generated figures are retained locally pending review
-of the tutorial dataset's sharing conditions.
+Generated figures are shared with dataset attribution.
 
 The public-URL execution script has passed syntax
 validation but has not been independently rerun.
 
 The completed local analysis used downloaded input files.
+
+## 18. Dataset attribution
+
+Dataset: nf-core/airrflow tutorial data
+
+Creators: Meng, Hailong, Jensen, Cole, Gabernet, Gisela
+
+Source: https://zenodo.org/records/11373741
+
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The figures were generated independently from AIRRflow
+tutorial outputs. The lineage-tree layout was modified
+for readability without changing the inferred trees.
+
+Original receptor sequence data are not redistributed.
