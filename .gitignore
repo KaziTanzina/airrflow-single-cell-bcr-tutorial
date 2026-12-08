@@ -1,0 +1,16 @@
+data/
+reference/
+work/
+results/
+logs/
+bin/
+pipeline/
+.nextflow/
+.nextflow*
+.DS_Store
+.Rhistory
+.RData
+*.RDS
+*.sif
+*.img
+config/assembled_local.tsv
